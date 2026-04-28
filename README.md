@@ -1,5 +1,9 @@
 # Hermes Agent Setup Guide for Umbrel
 
+**Languages:** [English](README.md) | [한국어 (Korean)](README.ko.md)
+
+---
+
 **Complete installation and configuration guide for Hermes Agent on Umbrel**
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
